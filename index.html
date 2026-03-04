@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>weather_Application</title>
+    <link rel="stylesheet" href="output.css">
+</head>
+
+<body class="bg-[#02012b]">
+    <header class="flex justify-between items-center p-6">
+        <img src="/assets/images/logo.svg" alt="">
+        <!-- <button class="units bg-[#26243f] w-20 m-3 flex justify-between rounded p-2 cursor-pointer"><img
+                src="/assets/images/icon-units.svg" alt="">Units</button> -->
+    </header>
+    <main class="text-[#feffff]">
+        <h1 class="p-6 text-center text-4xl">How's the sky looking today</h1>
+        <div class="flex items-center justify-center gap-4">
+            <!-- Input Box -->
+            <div class="flex items-center gap-3 border border-gray-600 bg-transparent rounded-xl px-3 py-2 w-[360px]">
+
+                <!-- Search Icon -->
+                <img src="/assets/images/icon-search.svg" alt="search" class="w-5 h-5 opacity-80">
+                <!-- Input -->
+                <input type="text" placeholder="Search for a place..."
+                    class="input flex-1 bg-transparent outline-none text-sm placeholder-gray-400">
+            </div>
+            <!-- Button (outside input) -->
+            <button
+                class="button px-6 py-2.5 bg-gray-600 rounded-xl text-sm font-medium hover:bg-gray-500 cursor-pointer transition">
+                Search
+            </button>
+        </div>
+
+
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-8 gap-4 p-9 m-3 w-full">
+
+            <div class="bg-[#26243f] rounded-xl p-4  col-span-full weather-card">
+
+                <h2>Berlin, Germany</h2>
+                <p>Tuesday, Aug 5, 2025</p>
+                <div class="temp">20°</div>
+
+            </div>
+
+            <div class="stat bg-[#26243f] rounded-xl p-4 col-span-2">
+                <h2>Feels Like</h2>
+                <p class="value">25°C</p>
+            </div>
+            <div class="stat bg-[#26243f] rounded-xl p-4 col-span-2">
+                <h2>Humidity</h2>
+                <p class="value">25%</p>
+            </div>
+            <div class="stat bg-[#26243f] rounded-xl p-4 col-span-2">
+                <h2>Wind</h2>
+                <p class="value">10 km/h</p>
+            </div>
+            <div class="stat bg-[#26243f] rounded-xl p-4 col-span-2">
+                <h2>precipitation</h2>
+                <p class="value">25%</p>
+            </div>
+           <section class="daily-forecast col-span-full mt-6">
+                <h3>Daily forecast</h3>
+                 <div class="daily-list col-span-full grid md:grid-cols-7 gap-4">
+                    <!-- <div class="bg-[#26243f] rounded-xl p-4 h-40">
+                        <h2>Sun</h2>
+                        <p>24°C</p>
+                    </div>
+                    <div class="bg-[#26243f] rounded-xl p-4">
+                        <h2>Mon</h2>
+                        <p>10°C</p>
+                    </div>
+                    <div class="bg-[#26243f] rounded-xl p-4">
+                        <h2>Tue</h2>
+                        <p>10°C</p>
+                    </div>
+                    <div class="bg-[#26243f] rounded-xl p-4">
+                        <h2>Wed</h2>
+                        <p>27°C</p>
+                    </div>
+                    <div class="bg-[#26243f] rounded-xl p-4">
+                        <h2>Thu</h2>
+                        <p>27°C</p>
+                    </div>
+                    <div class="bg-[#26243f] rounded-xl p-4">
+                        <h2>Fri</h2>
+                        <p>27°C</p>
+                    </div>
+                    <div class="bg-[#26243f] rounded-xl p-4">
+                        <h2>Sat</h2>
+                        <p>27°C</p>
+                    </div> --> 
+                </div>
+            </section>
+        </section>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
