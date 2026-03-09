@@ -7,7 +7,6 @@
     <title>weather_Application</title>
     <link rel="stylesheet" href="output.css">
 </head>
-
 <body class="bg-[#02012b]">
     <header class="flex justify-between items-center p-6">
         <img src="/assets/images/logo.svg" alt="">
@@ -45,11 +44,10 @@
             </div>
 
             <div class="stat bg-[#26243f] rounded-xl p-4 col-span-2">
-                <h2>Feels Like</h2>
                 <p class="value">25°C</p>
             </div>
             <div class="stat bg-[#26243f] rounded-xl p-4 col-span-2">
-                <h2>Humidity</h2>
+                <h2>Humidity<svg>/assets/images/icon-snow.webp</svg></h2>
                 <p class="value">25%</p>
             </div>
             <div class="stat bg-[#26243f] rounded-xl p-4 col-span-2">
@@ -94,9 +92,11 @@
                 </div>
             </section>
         </section>
-
-    </main>
-    <!-- popup-box -->
+        <section class="p-4 mt-6 bg-[#1a1a2e] rounded-xl">
+  <h3 class="text-white mb-2">Search History</h3>
+  <ul id="historyList" class="list-disc list-inside text-gray-300"></ul>
+</section>
+<!-- popup-box -->
      <div class="overlay" id="overlay">
 
   <div class="popup">
