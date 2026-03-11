@@ -7,6 +7,7 @@
     <title>weather_Application</title>
     <link rel="stylesheet" href="output.css">
 </head>
+
 <body class="bg-[#02012b]">
     <header class="flex justify-between items-center p-6">
         <img src="/assets/images/logo.svg" alt="">
@@ -31,23 +32,18 @@
                 Search
             </button>
         </div>
-
-
         <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-8 gap-4 p-9 m-3 w-full">
-
             <div class="bg-[#26243f] rounded-xl p-4  col-span-full weather-card">
-
                 <h2>Berlin, Germany</h2>
                 <p>Tuesday, Aug 5, 2025</p>
                 <div class="temp">20°</div>
-
             </div>
 
             <div class="stat bg-[#26243f] rounded-xl p-4 col-span-2">
                 <p class="value">25°C</p>
             </div>
             <div class="stat bg-[#26243f] rounded-xl p-4 col-span-2">
-                <h2>Humidity<svg>/assets/images/icon-snow.webp</svg></h2>
+                <h2>Humidity</h2>
                 <p class="value">25%</p>
             </div>
             <div class="stat bg-[#26243f] rounded-xl p-4 col-span-2">
@@ -58,9 +54,9 @@
                 <h2>precipitation</h2>
                 <p class="value">25%</p>
             </div>
-           <section class="daily-forecast col-span-full mt-6">
+            <section class="daily-forecast col-span-full mt-6">
                 <h3>Daily forecast</h3>
-                 <div class="daily-list col-span-full grid md:grid-cols-7 gap-4">
+                <div class="daily-list col-span-full grid md:grid-cols-7 gap-4">
                     <!-- <div class="bg-[#26243f] rounded-xl p-4 h-40">
                         <h2>Sun</h2>
                         <p>24°C</p>
@@ -88,25 +84,23 @@
                     <div class="bg-[#26243f] rounded-xl p-4">
                         <h2>Sat</h2>
                         <p>27°C</p>
-                    </div> --> 
+                    </div> -->
                 </div>
             </section>
         </section>
         <section class="p-4 mt-6 bg-[#1a1a2e] rounded-xl">
-  <h3 class="text-white mb-2">Search History</h3>
-  <ul id="historyList" class="list-disc list-inside text-gray-300"></ul>
-</section>
-<!-- popup-box -->
-     <div class="overlay" id="overlay">
+            <h3 class="text-white mb-2">Search History</h3>
+            <ul id="historyList" class="list-disc list-inside text-gray-300"></ul>
+        </section>
+        <!-- popup-box -->
+        <div class="overlay" id="overlay">
 
-  <div class="popup">
-    <h2>Response by server</h2>
-    <p id="popupMessage"></p>
-    <button id="closeBtn">Close</button>
-  </div>
-
-</div>
-
+            <div class="popup">
+                <h2>Response by server</h2>
+                <p id="popupMessage"></p>
+                <button id="closeBtn">Close</button>
+            </div>
+        </div>
     </main>
     <script src="script.js"></script>
 </body>
